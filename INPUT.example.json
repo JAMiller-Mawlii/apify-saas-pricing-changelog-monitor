@@ -1,0 +1,13 @@
+{
+  "urls": [
+    "https://www.beehiiv.com/pricing",
+    "https://github.com/pricing",
+    "https://buffer.com/pricing",
+    "https://linear.app/pricing",
+    "https://linear.app/changelog",
+    "https://github.blog/changelog/"
+  ],
+  "extractTiers": true,
+  "extractChangelogItems": true,
+  "maxChangelogItems": 8
+}

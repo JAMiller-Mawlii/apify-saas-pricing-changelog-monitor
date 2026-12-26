@@ -1,0 +1,342 @@
+[
+  {
+    "url": "https://www.beehiiv.com/pricing",
+    "final_url": "https://www.beehiiv.com/pricing",
+    "domain": "www.beehiiv.com",
+    "http_status": 200,
+    "ok": true,
+    "page_title": "Pricing - beehiiv — The newsletter platform built for growth",
+    "page_hash": "2c6070d48bc090893f2b523b61d150993841606c00146c35eafae6be72125626",
+    "pricing_hash": "acedc55fe0b271236f4a9e52f8d65c99d0506264c530e084474dea4bb32c30f2",
+    "tiers": [
+      {
+        "plan_name": "Free",
+        "price_monthly": 0,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Free plan",
+        "cta_text": null
+      },
+      {
+        "plan_name": "Lite",
+        "price_monthly": 49,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Yearly billing option shown",
+        "cta_text": "Try for free"
+      },
+      {
+        "plan_name": "Pro",
+        "price_monthly": 95,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Yearly billing option shown",
+        "cta_text": "Try for free"
+      },
+      {
+        "plan_name": "Enterprise",
+        "price_monthly": null,
+        "price_annual": null,
+        "currency": null,
+        "billing_note": "Custom pricing",
+        "cta_text": "Contact sales"
+      }
+    ],
+    "tier_count": 4,
+    "changelog_items": [],
+    "changelog_count": 0,
+    "latest_changelog_date": null,
+    "changed_since_previous": null,
+    "pricing_changed_since_previous": null,
+    "tier_changes": [],
+    "new_changelog_items": [],
+    "error": null,
+    "fetched_at": "2026-12-26T04:54:00Z"
+  },
+  {
+    "url": "https://github.com/pricing",
+    "final_url": "https://github.com/pricing",
+    "domain": "github.com",
+    "http_status": 200,
+    "ok": true,
+    "page_title": "GitHub plans and pricing · GitHub",
+    "page_hash": "f8f0ce23bb1445d00c86fce4f60a06696620f513592e4759f73590b9b2d08dbd",
+    "pricing_hash": "22be2a5e67a75732db16d6fd8da490459efc9485f97de0e57ad43719d442effb",
+    "tiers": [
+      {
+        "plan_name": "Free",
+        "price_monthly": 0,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Free plan",
+        "cta_text": "Create a free organization"
+      },
+      {
+        "plan_name": "Team",
+        "price_monthly": 4,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Per user",
+        "cta_text": "Continue with Team"
+      },
+      {
+        "plan_name": "Enterprise",
+        "price_monthly": 21,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Per user",
+        "cta_text": "Start a free trial"
+      }
+    ],
+    "tier_count": 3,
+    "changelog_items": [],
+    "changelog_count": 0,
+    "latest_changelog_date": null,
+    "changed_since_previous": null,
+    "pricing_changed_since_previous": null,
+    "tier_changes": [],
+    "new_changelog_items": [],
+    "error": null,
+    "fetched_at": "2026-12-26T04:54:01Z"
+  },
+  {
+    "url": "https://buffer.com/pricing",
+    "final_url": "https://buffer.com/pricing",
+    "domain": "buffer.com",
+    "http_status": 200,
+    "ok": true,
+    "page_title": "Pricing | Buffer",
+    "page_hash": "77d47e0a3d367b15eaa55c33f97d437c88d594919fe4f8c8f8976182000aaeaa",
+    "pricing_hash": "64758ed4dfdcbf7d757dd0e732c033a89f6749b02e47bde3c4db26fcbc837ed4",
+    "tiers": [
+      {
+        "plan_name": "Free",
+        "price_monthly": 0,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Free plan",
+        "cta_text": "Let's go"
+      },
+      {
+        "plan_name": "Essentials",
+        "price_monthly": 5,
+        "price_annual": 60,
+        "currency": "USD",
+        "billing_note": "Per channel; Yearly billing option shown",
+        "cta_text": "Start 14-day free trial"
+      },
+      {
+        "plan_name": "Team",
+        "price_monthly": 10,
+        "price_annual": 120,
+        "currency": "USD",
+        "billing_note": "Per channel; Yearly billing option shown",
+        "cta_text": "Start 14-day free trial"
+      }
+    ],
+    "tier_count": 3,
+    "changelog_items": [],
+    "changelog_count": 0,
+    "latest_changelog_date": null,
+    "changed_since_previous": null,
+    "pricing_changed_since_previous": null,
+    "tier_changes": [],
+    "new_changelog_items": [],
+    "error": null,
+    "fetched_at": "2026-12-26T04:54:02Z"
+  },
+  {
+    "url": "https://linear.app/pricing",
+    "final_url": "https://linear.app/pricing",
+    "domain": "linear.app",
+    "http_status": 200,
+    "ok": true,
+    "page_title": "Pricing – Linear",
+    "page_hash": "0a09de02b8e85e3402a4c504523329fe4d70aa183d82cd78a4b18c64ec2268a5",
+    "pricing_hash": "4d3a5cf30dcaa4da931680df5f8f75cbe524ee3282a56045bc9f1650b36c73a8",
+    "tiers": [
+      {
+        "plan_name": "Free",
+        "price_monthly": 0,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Free plan",
+        "cta_text": "Get started"
+      },
+      {
+        "plan_name": "Basic",
+        "price_monthly": 10,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Price shown with yearly billing selected; Per user",
+        "cta_text": "Get started"
+      },
+      {
+        "plan_name": "Business",
+        "price_monthly": 16,
+        "price_annual": null,
+        "currency": "USD",
+        "billing_note": "Price shown with yearly billing selected; Per user",
+        "cta_text": "Get started"
+      },
+      {
+        "plan_name": "Enterprise",
+        "price_monthly": null,
+        "price_annual": null,
+        "currency": null,
+        "billing_note": "Custom pricing",
+        "cta_text": "Contact sales"
+      }
+    ],
+    "tier_count": 4,
+    "changelog_items": [],
+    "changelog_count": 0,
+    "latest_changelog_date": null,
+    "changed_since_previous": null,
+    "pricing_changed_since_previous": null,
+    "tier_changes": [],
+    "new_changelog_items": [],
+    "error": null,
+    "fetched_at": "2026-12-26T04:54:03Z"
+  },
+  {
+    "url": "https://linear.app/changelog",
+    "final_url": "https://linear.app/changelog",
+    "domain": "linear.app",
+    "http_status": 200,
+    "ok": true,
+    "page_title": "Changelog – Linear",
+    "page_hash": "06217fcf80ce1b0da8d7244511ee04bb016c4ac05e1bda3240d4823717840c13",
+    "pricing_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "tiers": [],
+    "tier_count": 0,
+    "changelog_items": [
+      {
+        "date": "2026-12-17",
+        "title": "The place where your team builds",
+        "summary": "At Orbit, we introduced new ways to bring customer feedback, planning, coding agents, and review together in Linear.",
+        "url": "https://linear.app/changelog/2026-12-17-orbit-launches"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Linear Documents",
+        "summary": "We’re introducing Linear Documents , a simple way for your whole company to write and share knowledge directly in the context of your plans, projects, and agents, so teams can directly turn ideas into shipped features.",
+        "url": "https://linear.app/changelog/2026-12-03-linear-documents"
+      },
+      {
+        "date": "2026-11-12",
+        "title": "Bring your own key (BYOK)",
+        "summary": "You can now bring your own key to Linear’s cloud coding agent and use your existing provider credits and negotiated rates.",
+        "url": "https://linear.app/changelog/2026-11-12-bring-your-own-key"
+      },
+      {
+        "date": "2026-11-05",
+        "title": "Mobile Diffs",
+        "summary": "Diffs, Linear’s fast and focused review experience, is now available for iOS and Android.",
+        "url": "https://linear.app/changelog/2026-11-04-mobile-diffs"
+      },
+      {
+        "date": "2026-10-22",
+        "title": "More ways to run and share Loops",
+        "summary": "Loops automate product work by responding to changes in Linear and connected tools. You can now trigger them from Slack and GitHub, share them as templates, and customize their reasoning levels.",
+        "url": "https://linear.app/changelog/2026-10-22-slack-and-github-loops"
+      },
+      {
+        "date": "2026-10-08",
+        "title": "Stacked pull requests",
+        "summary": "Stacked pull requests are now displayed in Linear Diffs. Move through a stack and see review, CI, and merge status at a glance. Related PRs are grouped into a single collapsible row in Reviews, alongside their issue and project context.",
+        "url": "https://linear.app/changelog/2026-10-08-stacked-pull-requests"
+      },
+      {
+        "date": "2026-09-24",
+        "title": "New controls for Linear coding agent",
+        "summary": "Coding sessions are the shortest path from issue to diff. Assign a task to Linear Agent, and it works in a secure cloud environment to write and test the code before opening a pull request for review.",
+        "url": "https://linear.app/changelog/2026-09-24-new-controls-for-linear-coding-agent"
+      },
+      {
+        "date": "2026-09-14",
+        "title": "Loops for product management",
+        "summary": "Loops are recurring agent workflows for teams. They now respond to more workspace activity, including changes to initiatives, projects, and cycles. They can also edit Linear documents and post updates to Slack.",
+        "url": "https://linear.app/changelog/2026-09-14-loops-for-product-management"
+      }
+    ],
+    "changelog_count": 8,
+    "latest_changelog_date": "2026-12-17",
+    "changed_since_previous": null,
+    "pricing_changed_since_previous": null,
+    "tier_changes": [],
+    "new_changelog_items": [],
+    "error": null,
+    "fetched_at": "2026-12-26T04:54:04Z"
+  },
+  {
+    "url": "https://github.blog/changelog/",
+    "final_url": "https://blog.github.com/changelog/",
+    "domain": "github.blog",
+    "http_status": 200,
+    "ok": true,
+    "page_title": "GitHub Changelog",
+    "page_hash": "65f34eaba97a552e80cbbb710164312a7d0f2376058d6d75820915e77955d92c",
+    "pricing_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "tiers": [],
+    "tier_count": 0,
+    "changelog_items": [
+      {
+        "date": "2026-12-24",
+        "title": "Automations cron trigger and more in Copilot for JetBrains",
+        "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…",
+        "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "summary": "This update expands secret scanning's detection coverage:",
+        "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Secret scanning adds a detector for Confluent",
+        "summary": "This update expands secret scanning's detection coverage:",
+        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Public monitoring adds alerts for generic patterns",
+        "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.",
+        "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Email notification fixes on github.com",
+        "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting.",
+        "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.",
+        "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Issue timeline preview on by default and draft issue status",
+        "summary": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…",
+        "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "GPT-Ada is now in private preview for GitHub Copilot",
+        "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.",
+        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+      }
+    ],
+    "changelog_count": 8,
+    "latest_changelog_date": "2026-12-24",
+    "changed_since_previous": null,
+    "pricing_changed_since_previous": null,
+    "tier_changes": [],
+    "new_changelog_items": [],
+    "error": null,
+    "fetched_at": "2026-12-26T04:54:05Z"
+  }
+]
