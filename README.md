@@ -1,5 +1,7 @@
 # SaaS Pricing & Changelog Monitor
 
+**Run it on Apify Store:** [SaaS Pricing & Changelog Monitor](https://apify.com/unbiased_merganser/apify-saas-pricing-changelog-monitor). Start a run in the browser, schedule it weekly, or call it from the Apify API.
+
 Track **public SaaS pricing pages and changelogs** and get structured results: pricing tiers, a page fingerprint, recent changelog entries, and clear change flags when compared with a previous snapshot. Uses lightweight HTTP requests only, so runs are fast and inexpensive. No browser, no paid proxies, and no API keys required.
 
 Built by **Mawlii Digital**. Questions or custom monitoring requests: **J.A. Miller**, [contact@mawlii.com](mailto:contact@mawlii.com).
@@ -108,3 +110,8 @@ Monitor only public pages, respect each site's terms and robots directives, and 
 ## Support
 
 Need a site-specific parser or a custom change alert? Contact **J.A. Miller** at [contact@mawlii.com](mailto:contact@mawlii.com).
+
+## Links
+
+- Apify Store: [https://apify.com/unbiased_merganser/apify-saas-pricing-changelog-monitor](https://apify.com/unbiased_merganser/apify-saas-pricing-changelog-monitor)
+- Support: J.A. Miller, Mawlii Digital, [contact@mawlii.com](mailto:contact@mawlii.com)
