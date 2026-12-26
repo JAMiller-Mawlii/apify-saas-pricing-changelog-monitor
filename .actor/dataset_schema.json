@@ -1,0 +1,78 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Monitored pages",
+      "transformation": {
+        "fields": [
+          "url",
+          "http_status",
+          "page_title",
+          "tier_count",
+          "tiers",
+          "changelog_count",
+          "changelog_items",
+          "latest_changelog_date",
+          "changed_since_previous",
+          "pricing_changed_since_previous",
+          "page_hash",
+          "error"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Monitored URL",
+            "format": "link"
+          },
+          "http_status": {
+            "label": "HTTP status",
+            "format": "text"
+          },
+          "page_title": {
+            "label": "Page title",
+            "format": "text"
+          },
+          "tier_count": {
+            "label": "Pricing tiers found",
+            "format": "text"
+          },
+          "tiers": {
+            "label": "Pricing tiers",
+            "format": "text"
+          },
+          "changelog_count": {
+            "label": "Changelog entries found",
+            "format": "text"
+          },
+          "changelog_items": {
+            "label": "Recent changelog entries",
+            "format": "text"
+          },
+          "latest_changelog_date": {
+            "label": "Latest changelog date",
+            "format": "text"
+          },
+          "changed_since_previous": {
+            "label": "Page changed since previous snapshot",
+            "format": "text"
+          },
+          "pricing_changed_since_previous": {
+            "label": "Pricing changed since previous snapshot",
+            "format": "text"
+          },
+          "page_hash": {
+            "label": "Page fingerprint (SHA-256)",
+            "format": "text"
+          },
+          "error": {
+            "label": "Error, if the page could not be fetched",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

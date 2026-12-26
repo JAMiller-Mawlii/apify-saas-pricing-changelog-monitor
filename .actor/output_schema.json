@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Monitored pages",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Monitored pages",
+      "description": "One record per monitored URL with pricing tiers, page hash, changelog entries, and change flags",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Counts of pages, tiers, changelog entries, and charging summary",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

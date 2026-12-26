@@ -1,0 +1,23 @@
+{
+  "note": "Reference copy of the recommended pay-per-event pricing. Apify reads pricing from the Actor's Publication settings in Apify Console, not from this file.",
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "isPPEPlatformUsagePaidByUser": false,
+  "pricingPerEvent": {
+    "actorChargeEvents": {
+      "page-monitored": {
+        "eventTitle": "Page monitored",
+        "eventDescription": "Charged once for each pricing or changelog page fetched successfully and saved to the dataset. Failed pages are not charged.",
+        "eventPriceUsd": 0.005,
+        "isOneTimeEvent": false
+      },
+      "apify-actor-start": {
+        "eventTitle": "Actor start",
+        "eventDescription": "Default start event that covers startup compute. Charged once per run.",
+        "eventPriceUsd": 0.00005,
+        "isOneTimeEvent": true
+      }
+    }
+  },
+  "displayPrice": "$5.00 per 1,000 pages"
+}

@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "saas-pricing-changelog-monitor",
+  "title": "SaaS Pricing & Changelog Monitor",
+  "description": "Monitor public SaaS pricing and changelog pages over lightweight HTTP. Get structured pricing tiers, a page fingerprint, recent changelog entries, and change detection against a previous snapshot.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-empty",
+    "generatedBy": "Grok Bot"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

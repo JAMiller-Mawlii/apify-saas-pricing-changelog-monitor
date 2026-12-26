@@ -1,0 +1,50 @@
+{
+  "title": "SaaS Pricing & Changelog Monitor input",
+  "type": "object",
+  "schemaVersion": 1,
+  "required": [
+    "urls"
+  ],
+  "properties": {
+    "urls": {
+      "title": "Pricing or changelog URLs",
+      "type": "array",
+      "description": "Public SaaS pricing or changelog page URLs to monitor.",
+      "editor": "stringList",
+      "prefill": [
+        "https://www.beehiiv.com/pricing",
+        "https://github.com/pricing",
+        "https://linear.app/changelog"
+      ]
+    },
+    "extractTiers": {
+      "title": "Extract pricing tiers",
+      "type": "boolean",
+      "description": "Extract structured pricing tiers (plan name, monthly price, annual price, currency, billing note, call to action) from pricing pages.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "extractChangelogItems": {
+      "title": "Extract changelog entries",
+      "type": "boolean",
+      "description": "Extract recent changelog entries (date, title, summary, link).",
+      "editor": "checkbox",
+      "default": true
+    },
+    "maxChangelogItems": {
+      "title": "Maximum changelog entries per page",
+      "type": "integer",
+      "description": "How many of the most recent changelog entries to keep per page.",
+      "editor": "number",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "previousSnapshotUrl": {
+      "title": "Previous snapshot URL",
+      "type": "string",
+      "description": "Optional. URL of a previous dataset export (JSON) from this Actor, for example the API dataset items URL of an earlier run. Used to flag page changes, pricing changes, and new changelog entries. A local JSON file path also works for local runs.",
+      "editor": "textfield"
+    }
+  }
+}
